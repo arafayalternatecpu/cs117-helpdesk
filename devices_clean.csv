@@ -1,0 +1,7 @@
+device_id,device_type,status,assigned_to
+D201,Laptop,Active,Ali
+D202,Desktop,Active,Sara
+D203,Printer,Repair,Lab A
+D204,Laptop,Active,Hina
+D205,Router,Spare,Store
+D206,Desktop,Repair,Bilal
