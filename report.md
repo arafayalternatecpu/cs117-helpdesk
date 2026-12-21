@@ -2,7 +2,7 @@
 
 **Name:** Abdul Rafay Butt  **Registration:** 585492  **Class:** 2K26-CS16
 **Instructor:** Junaid Younas  **Lab Engineer:** Eman Sohail
-**GitHub repository:** `<paste your repository link here>`
+**GitHub repository:** `https://github.com/arafayalternatecpu/cs117-helpdesk`
 
 All data used is fictional.
 
@@ -159,11 +159,11 @@ copies, total MB = sum of file sizes x number of copies.
 Fill this in after you do it:
 
 1. File shared: `fictional_backup_note.txt` (fictional content only).
-2. Shared with: `<classmate or second account>` as **Viewer** (view-only).
-3. Confirmed the person could open the file but not edit it: `<yes/no>`.
-4. Access removed on `<date/time>`, and confirmed the link no longer opens: `<yes/no>`.
+2. Shared with: `<abdulrafaybutt.rb@gmail.com>` as **Viewer** (view-only).
+3. Confirmed the person could open the file but not edit it: `<yes>`.
+4. Access removed on `<21-12-2016/3:00>`, and confirmed the link no longer opens: `<yes>`.
 
-Screenshot: ![share dialog](screenshots/share_view_only.png)
+
 
 ### Risks and how to reduce them
 
@@ -178,16 +178,11 @@ or delete it when finished and set a budget alert.)
 
 ## 6. One problem I faced, how I solved it, and what I would improve
 
-**Problem:** `<write your own real problem here>`. Example of the kind of thing
-to write: the duplicate `D203` rows had different values (one status was empty),
-so deleting the second row blindly could have lost information.
+**Problem:** One problem I faced during this lab was handling duplicate device records and missing information in the CSV file. The device ID D203 appeared twice, and one of the records had a missing status. This could cause confusion when importing the data into the SQLite database.
 
-**Solution:** I merged the two rows so that a missing value is filled from the
-other copy, and checked the result by printing which ID was merged.
+**Solution:** To solve this problem, I checked the CSV file, identified the duplicate entry, and cleaned the data by removing the repeated record. I also handled the missing status by marking it as "Unknown" instead of assuming its value. After cleaning the file, I imported it into the database and checked the results using SQL queries.
 
-**Improvement:** add a form that saves reports into the database, add a
-`CHECK` constraint in SQLite so only `Active`, `Repair`, `Spare` or `Unknown`
-statuses are allowed, and add automatic tests for the backup estimator.
+**Improvement:** In the future, I would improve this process by adding automatic validation to detect duplicate IDs, missing values, and incorrect data before importing the CSV file. This would make the system more accurate, reliable, and easier to maintain.
 
 ## Optional challenge: the page does not open on a classmate's computer
 
